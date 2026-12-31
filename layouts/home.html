@@ -16,26 +16,10 @@
       <img src="/knot.svg" alt="" width="180" height="180">
       {{ .Content }}
       <nav aria-label="Main">
-        <a href="#projects">Projects</a>
         <a href="#reading">Reading</a>
         <a href="{{ .Params.github }}" class="external">GitHub</a>
       </nav>
     </header>
-
-    <section id="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Selected projects</h2>
-      <ul>
-        {{ range .Params.projects }}
-        <li>
-          <a href="{{ .url }}">
-            <span class="external">{{ .name }}</span>
-            <small>{{ .tech }}</small>
-            <span class="detail">{{ .detail }}</span>
-          </a>
-        </li>
-        {{ end }}
-      </ul>
-    </section>
 
     <section id="reading" aria-labelledby="reading-heading">
       <h2 id="reading-heading">Favorite reads</h2>
