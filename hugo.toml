@@ -1,6 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://eamonncarson.github.io/'
 languageCode = 'en-us'
 title = 'Eamonn Carson'
-
-[params]
-  description = 'Machine Learning Engineer and Researcher'
+disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']

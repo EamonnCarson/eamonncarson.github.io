@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.Title }}</title>
+  <meta name="description" content="{{ .Description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/home.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>{{ site.Title }}</h1>
+      <img src="/knot.svg" alt="" width="180" height="180">
+      {{ .Content }}
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#reading">Reading</a>
+        <a href="{{ .Params.github }}" class="external">GitHub</a>
+      </nav>
+    </header>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected projects</h2>
+      <ul>
+        {{ range .Params.projects }}
+        <li>
+          <a href="{{ .url }}">
+            <span class="external">{{ .name }}</span>
+            <small>{{ .tech }}</small>
+            <span class="detail">{{ .detail }}</span>
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+
+    <section id="reading" aria-labelledby="reading-heading">
+      <h2 id="reading-heading">Favorite reads</h2>
+      <ul>
+        {{ range .Params.reading }}
+        <li>
+          <a href="{{ .url }}">
+            <span class="external">{{ .name }}</span>
+            <small>{{ .source }}</small>
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
