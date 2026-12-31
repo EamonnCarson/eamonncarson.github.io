@@ -1,4 +1,3 @@
 baseURL = 'https://eamonncarson.github.io/'
-languageCode = 'en-us'
 title = 'Eamonn Carson'
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
